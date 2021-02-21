@@ -3,7 +3,7 @@
 
 ---
 
-![Minato Namikaze aka Yondaime Hokage](https://media.discordapp.net/attachments/777918705098686465/810168201089908756/image4.png "Minato Namikaze aka Yondaime Hokage")
+![Minato Namikaze aka Yondaime Hokage](https://media.discordapp.net/attachments/777918705098686465/813083579223506954/image0.jpg?width=1020&height=388 "Minato Namikaze aka Yondaime Hokage")
 
 ---
 
@@ -120,4 +120,4 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 - From **00:00 AM IST**
 - To **07:00 AM IST**
 
-![Naruto Uzumaki aka Kyubbi Jinchuriki](https://media.discordapp.net/attachments/777918705098686465/810190582387310632/image1.png "Naruto Uzumaki aka Kyubbi Jinchuriki")
+![Naruto Uzumaki aka Kyubbi Jinchuriki](https://media.discordapp.net/attachments/777918705098686465/813084945534418954/image0.jpg?width=1020&height=388 "Naruto Uzumaki aka Kyubbi Jinchuriki")
