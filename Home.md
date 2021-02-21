@@ -29,7 +29,7 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 - resolved 
 - support
 #
-### ImageManipulation
+### Image Manipulation
 - bi
 - captcha 
 - enby 
