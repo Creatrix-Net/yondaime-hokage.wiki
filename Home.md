@@ -12,7 +12,7 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 ---
 
 #
-###### Fun
+### Fun
 - 8ball 
 - high5 
 - hug 
@@ -21,15 +21,15 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 - slap 
 - spank
 #
-###### Games
+### Games
 - chatbot 
 - reaction
 #
-###### Help
+### Help
 - resolved 
 - support
 #
-###### ImageManipulation
+### ImageManipulation
 - bi
 - captcha 
 - enby 
@@ -44,7 +44,7 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 - wi 
 - wni
 #
-###### Info
+### Info
 - avatar 
 - joinedat 
 - lp 
@@ -56,7 +56,7 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 - vote 
 - who
 #
-###### Invites
+### Invites
 - invitestats
 #
 ###### Moderation
@@ -66,7 +66,7 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 - setdelay 
 - unban
 #
-###### Music
+### Music
 - connect 
 - disconnect 
 - equalizer 
@@ -81,15 +81,15 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 - swap_dj
 - volume
 #
-###### MystbinApi
+### MystbinApi
 - getmystbin
 - mystbin
 #
-###### OwnerOnly
+### OwnerOnly
 - eval
 - dev
 #
-###### Random
+### Random
 - ar
 - braille
 - feedback 
@@ -104,17 +104,10 @@ Thank's for using **@Minato Namikaze**, the list below shows all commands in the
 - stats 
 - tts
 #
-###### Server Setup
+### Server Setup
 - setup
 #
-###### Snipe
+### Snipe
 - snipe
 
 ---
-
-#
-##### My sleeping time is
-- From **00:00 AM IST**
-- To **07:00 AM IST**
-
-![Naruto Uzumaki aka Kyubbi Jinchuriki](https://media.discordapp.net/attachments/777918705098686465/813084945534418954/image0.jpg?width=1020&height=388 "Naruto Uzumaki aka Kyubbi Jinchuriki")
