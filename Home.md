@@ -20,9 +20,12 @@
 ***
 
 ### Minato Namikaze Bot Docs Help
-* [Commands List](https://dhruvacube.github.io/yondaime-hokage/help)
-* [Privacy Policy](https://dhruvacube.github.io/yondaime-hokage/privacy_policy)
+* [Commands List](https://github.com/Dhruvacube/yondaime-hokage/wiki/Commands-List)
+* [Privacy Policy](https://github.com/Dhruvacube/yondaime-hokage/wiki/Privacy-Policy)
+* [Sleeping Time](https://github.com/Dhruvacube/yondaime-hokage/wiki/Sleeping-Time)
+
 * [Widgets](https://dhruvacube.github.io/yondaime-hokage/widgets)
+* [Social Links](https://github.com/Dhruvacube/yondaime-hokage/wiki/Social-Links)
 
 ***
 
