@@ -1,113 +1,48 @@
-# Hi I am **Minato Namikaze**, 
-## **Yondaime Hokage**  
+# Minato Namikaze
+###### **Yondaime Hokage**  
 
----
+[![Discord Bots](https://top.gg/api/widget/status/779559821162315787.svg)](https://top.gg/bot/779559821162315787) [![Discord Bots](https://botlist.space/bot/779559821162315787/badge?property=prefix&style=plastic&color=informational)](https://top.gg/bot/779559821162315787)
 
-![Minato Namikaze aka Yondaime Hokage](https://media.discordapp.net/attachments/777918705098686465/813083579223506954/image0.jpg?width=1020&height=388 "Minato Namikaze aka Yondaime Hokage")
+![Minato Namikaze](https://i.imgur.com/WOCK4g1.jpg "Minato Namikaze")
 
----
+[![Discord Bots](https://top.gg/api/widget/status/779559821162315787.svg)](https://top.gg/bot/779559821162315787) [![Discord Bots](https://botlist.space/bot/779559821162315787/badge?property=prefix&style=plastic&color=informational)](https://top.gg/bot/779559821162315787)
 
-Thank's for using **@Minato Namikaze**, the list below shows all commands in their respective groups :)
 
----
+* [Support Server](https://discord.gg/g9zQbjE73K)
+* [TopGG](https://top.gg/bot/779559821162315787)
+* [Discord Bot List](https://discordbotlist.com/bots/minato-namikaze)
+* [BOTLIST](https://botlist.space/bot/779559821162315787)
+* [BOTS FOR DISCORD](https://botsfordiscord.com/bot/779559821162315787)
+* [DISCORD BOATS](https://discord.boats/bot/779559821162315787)
+* [DISCORD LABS](https://bots.discordlabs.org/bot/779559821162315787)
+* [DiscordListoLogy](https://discordlistology.com/bots/779559821162315787)
 
-#
-### Fun
-- 8ball 
-- high5 
-- hug 
-- party 
-- poke 
-- slap 
-- spank
-#
-### Games
-- chatbot 
-- reaction
-#
-### Help
-- resolved 
-- support
-#
-### Image Manipulation
-- bi
-- captcha 
-- enby 
-- jail 
-- magik 
-- message 
-- pan 
-- pixel
-- rainbow 
-- triggered 
-- wanted 
-- wi 
-- wni
-#
-### Info
-- avatar 
-- joinedat 
-- lp 
-- ping 
-- server 
-- source 
-- spotify 
-- user 
-- vote 
-- who
-#
-### Invites
-- invitestats
-#
-###### Moderation
-- ban 
-- kick 
-- purge
-- setdelay 
-- unban
-#
-### Music
-- connect 
-- disconnect 
-- equalizer 
-- nowplaying
-- pause 
-- play 
-- queue 
-- resume 
-- shuffle 
-- skip 
-- stop 
-- swap_dj
-- volume
-#
-### MystbinApi
-- getmystbin
-- mystbin
-#
-### OwnerOnly
-- eval
-- dev
-#
-### Random
-- ar
-- braille
-- feedback 
-- gay 
-- hi 
-- magic
-- owoify 
-- qr
-- remind 
-- show_color
-- sn 
-- stats 
-- tts
-#
-### Server Setup
-- setup
-#
-### Snipe
-- snipe
+***
 
----
+### Minato Namikaze Bot Docs
+* [Docs](https://dhruvacube.github.io/yondaime-hokage/)
+* [Commands List](https://dhruvacube.github.io/yondaime-hokage/help)
+* [Privacy Policy](https://dhruvacube.github.io/yondaime-hokage/privacy_policy)
+* [Widgets](https://dhruvacube.github.io/yondaime-hokage/widgets)
+
+***
+
+### Support Server
+* [TopGG](https://top.gg/servers/747480356625711204)
+* [Disboard](https://disboard.org/server/747480356625711204)
+* [Discord Bot List](https://discordbotlist.com/servers/konohagakure)
+* [DIscord Extreme List](https://discordextremelist.xyz/en-US/servers/747480356625711204)
+
+***
+
+### Widgets
+
+[![Discord Bots](https://top.gg/api/widget/779559821162315787.svg)](https://top.gg/bot/779559821162315787)
+
+[![Bots for Discord](https://botsfordiscord.com/api/bot/779559821162315787/widget)](https://botsfordiscord.com/bots/779559821162315787)  [![Discord Boats](https://discord.boats/api/widget/779559821162315787)](https://discord.boats/bot/779559821162315787)
+
+[![Minato Namikaze's Widget](https://api.botlist.space/widget/779559821162315787/2 "Minato Namikaze's Widget")](https://botlist.space/bot/779559821162315787?utm_source=bls&utm_medium=widget&utm_campaign=779559821162315787)
+
+***
+
+![Namikaze Family](https://media.discordapp.net/attachments/777918705098686465/813086521481232414/image0.jpg)
