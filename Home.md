@@ -46,5 +46,3 @@
 [![Minato Namikaze's Widget](https://api.botlist.space/widget/779559821162315787/2 "Minato Namikaze's Widget")](https://botlist.space/bot/779559821162315787?utm_source=bls&utm_medium=widget&utm_campaign=779559821162315787)
 
 ***
-
-![Namikaze Family](https://media.discordapp.net/attachments/777918705098686465/813086521481232414/image0.jpg)
