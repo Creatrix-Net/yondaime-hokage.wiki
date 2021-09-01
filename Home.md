@@ -34,5 +34,3 @@ Infinity BotList | [![Infinity Bot List Widget](https://infinitybotlist.com/bots
 
 ***
 
-![Namikaze Family](https://media.discordapp.net/attachments/777918705098686465/813086521481232414/image0.jpg)
-
