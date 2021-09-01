@@ -36,5 +36,3 @@ Infinity Botlist       | <a href="https://botlist.site/bots/779559821162315787" 
 
 ***
 
-![Namikaze Family](https://media.discordapp.net/attachments/777918705098686465/813086521481232414/image0.jpg)
-
