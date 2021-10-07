@@ -1,1 +1,1 @@
-![Naruto](https://i.imgur.com/GtGC7Ek.jpeg)
+![Naruto](https://i.imgur.com/knPSUxI.jpg)
